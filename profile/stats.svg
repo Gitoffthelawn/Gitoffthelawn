@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Gitoffthelawn&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 257, Total Commits  : 3368, Total PRs: 869, Total Issues: 1372, Total Discussions Started: 82, Contributed to (last year): 118</desc>
+        <desc id="descId">Total Stars Earned: 257, Total Commits  : 3400, Total PRs: 869, Total Issues: 1372, Total Discussions Started: 82, Contributed to (last year): 116</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 18.7642789359123;
+        stroke-dashoffset: 18.67527946065381;
       }
     }
   
@@ -244,7 +244,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >118</text>
+      >116</text>
     </g>
   </g>
     </svg>
